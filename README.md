@@ -31,7 +31,7 @@
 本项目使用 Vite + React + TypeScript 构建。
 
 ### 前置依赖
-- [Node.js](https://nodejs.org/) (推荐 LTS 版本，>= 18.0.0)
+- [Node.js](https://nodejs.org/) >= 22.12.0
 - npm / pnpm / yarn
 
 ### 快速启动
@@ -69,7 +69,7 @@
 
 ## 技术架构
 
-- **UI / 视图层**：React 19、Tailwind CSS
+- **UI / 视图层**：React 19、普通 CSS
 - **语言 / 构建工具**：TypeScript、Vite
 - **本地数据库**：IndexedDB（封装统一持久化存储）
 - **离线与 PWA**：Workbox / Vite Plugin PWA
