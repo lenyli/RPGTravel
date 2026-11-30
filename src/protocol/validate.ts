@@ -1,7 +1,8 @@
 import { tripSchema, type RPGTrip } from './schema';
 import { isReservedId, MAX_REPLY_BYTES, unsafeStructureIssue } from './extract';
+import type { Issue } from './issue';
 
-export type Issue = { code: string; path: string; message: string };
+export type { Issue };
 export type TripValidation =
   | { success: true; data: RPGTrip; warnings: string[] }
   | { success: false; errors: Issue[] };

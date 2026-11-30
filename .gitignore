@@ -31,6 +31,7 @@
 !/src/pages/RoutePage.tsx
 !/src/ai/deepseek.ts
 !/src/protocol/extract.ts
+!/src/protocol/issue.ts
 !/src/protocol/normalize.ts
 !/src/protocol/prompt.ts
 !/src/protocol/schema.ts

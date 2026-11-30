@@ -1,5 +1,5 @@
 import { jsonrepair } from 'jsonrepair';
-import type { Issue } from './validate';
+import type { Issue } from './issue';
 
 export const MAX_REPLY_BYTES = 2 * 1024 * 1024;
 export const MAX_ENVELOPE_BYTES = 20 * 1024 * 1024;
